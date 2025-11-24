@@ -1,0 +1,54 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="head">Welcome</h2>
+    <button id="changeBtn">changeBtn</button>
+    <script>
+        const head=document.getElementById("head")
+        const changeBtn = document.getElementById("changeBtn")
+
+        changeBtn.addEventListener("click", function(){
+            head.style.color= "blue"
+            head.style.backgroundColor ="lightgray"
+            head.style.fontSize ="30px"
+        })
+    </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .special {
+                color: red;
+                background-color: yellow;
+                padding: 10px;
+                font-size: 25px;
+            }
+    </style>
+</head>
+
+<body>
+    <h2 id="text">hello user</h2>
+    <button id="btn">change style</button>
+    <script>
+        const text = document.getElementById("text")
+        const btn = document.getElementById("btn")
+        btn.addEventListener("click", function () {
+            text.classList.toggle("special")
+        })
+    </script>
+</body>
+
+</html>
